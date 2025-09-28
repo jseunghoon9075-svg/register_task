@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="register">
+	<!-- 1.제일 먼저 할 것 RDBMS로 날릴 쿼리를 먼저 작성해준다 -->
+	<!-- 세미클론 하면안된다 입출력오류가 날 수 있고 기타 예외가 발생하는데 세미콜론 하나 찾기위해
+			많은 고생을 할 수 있다.
+		세미클론 금지, SELECT 문에서 애스터리스크는 사용안한다 >> * << -->
+		
+						<!-- 사용자의 입력값을 받기위해 해당 객체를 받아옴 -->
+	<!-- JAVA 객체의 필드를 가져오기위해선 #{} 문법을 사용해야한다 -->
+
+	<!-- 전체조회 -->		
+	<!-- 상품조회 -->
+
+						<!-- 기본 자료형은 언더바를 앞에 붙혀준다 -->
+
+</mapper>
