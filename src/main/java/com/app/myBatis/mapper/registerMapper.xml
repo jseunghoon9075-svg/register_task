@@ -8,7 +8,17 @@
 		
 						<!-- 사용자의 입력값을 받기위해 해당 객체를 받아옴 -->
 	<!-- JAVA 객체의 필드를 가져오기위해선 #{} 문법을 사용해야한다 -->
-
+	<insert id="insert">
+		INSERT INTO TBL_REGISTER
+		VALUES(SEQ_REGISTER.NEXTVAL, 
+				#{userNickName}, 
+				#{userPassword}, 
+				#{userName}, 
+				#{userAge}, 
+				#{userPhone}, 
+				#{userEmail}
+			)
+	</insert>
 	<!-- 전체조회 -->		
 	<!-- 상품조회 -->
 

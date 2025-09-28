@@ -7,7 +7,7 @@
 	</settings>
 		
 	<typeAliases>
-		<typeAlias type="com.app.vo.PostVO" alias="PostVO" />
+		<typeAlias type="com.app.vo.RegisterVO" alias="RegisterVO" />
 	</typeAliases>
 
 	<environments default="oracle">
@@ -24,7 +24,7 @@
 
 	
 	<mappers>
-		<mapper resource="com/app/myBatis/mapper/postMapper.xml"/>
+		<mapper resource="com/app/myBatis/mapper/registerMapper.xml"/>
 	</mappers>
 	
 	
